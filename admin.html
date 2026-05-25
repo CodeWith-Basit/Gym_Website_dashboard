@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Panel | PowerFit Gym</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-wrap">
+        <a class="logo" href="index.html">Power<span>Fit</span></a>
+        <button id="mobileToggle" class="mobile-toggle">Menu</button>
+        <nav id="navLinks" class="nav-links">
+          <a href="index.html">Home</a><a href="about.html">About</a><a href="membership.html">Membership</a><a href="trainers.html">Trainers</a><a href="programs.html">Services</a><a href="schedule.html">Schedule</a><a href="contact.html">Contact</a><a href="admin.html">Admin</a>
+          <button id="themeToggle" class="btn btn-outline">Theme</button>
+        </nav>
+      </div>
+    </header>
+    <main class="container section">
+      <h2 class="section-title">Admin Overview</h2>
+      <div class="grid-3">
+        <article class="card stat"><p class="muted">Total Users</p><p id="adminUsers" class="value">0</p></article>
+        <article class="card stat"><p class="muted">Total Bookings</p><p id="adminBookings" class="value">0</p></article>
+        <article class="card stat"><p class="muted">Contact Messages</p><p id="adminMessages" class="value">0</p></article>
+      </div>
+      <section class="section grid-2">
+        <article class="card"><h3>Manage Memberships</h3><p class="muted">Use this panel to monitor and update user membership levels.</p></article>
+        <article class="card"><h3>Manage Trainers & Plans</h3><p class="muted">Add, edit, or remove trainers and workout plans as needed.</p></article>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

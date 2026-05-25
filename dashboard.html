@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard | PowerFit Gym</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-wrap">
+        <a class="logo" href="index.html">Power<span>Fit</span></a>
+        <button id="mobileToggle" class="mobile-toggle">Menu</button>
+        <nav id="navLinks" class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="membership.html">Membership</a>
+          <a href="trainers.html">Trainers</a>
+          <a href="programs.html">Services</a>
+          <a href="schedule.html">Schedule</a>
+          <a href="contact.html">Contact</a>
+          <a href="dashboard.html">Dashboard</a>
+          <button id="themeToggle" class="btn btn-outline">Theme</button>
+        </nav>
+      </div>
+    </header>
+    <main class="container dashboard">
+      <h2 class="section-title">Hello, <span id="welcomeName"></span>!</h2>
+      <div class="grid-3">
+        <div class="card stat">
+          <p class="muted">Membership</p>
+          <p id="membershipStatus" class="value"></p>
+        </div>
+        <div class="card stat">
+          <p class="muted">Expiry Date</p>
+          <p id="membershipExpiry" class="value"></p>
+        </div>
+        <div class="card stat">
+          <p class="muted">Current Progress</p>
+          <p id="progressValue" class="value"></p>
+        </div>
+      </div>
+
+      <section class="section grid-2">
+        <article class="card">
+          <h3>Profile Details</h3>
+          <p>Name: <strong id="profileName"></strong></p>
+          <p>Email: <strong id="profileEmail"></strong></p>
+          <p>Phone: <strong id="profilePhone"></strong></p>
+          <p>Workout Plan: <strong id="workoutPlan"></strong></p>
+          <div class="progress" style="margin-top: 0.7rem">
+            <span id="progressBar" style="width: 0%"></span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Update Profile</h3>
+          <form id="profileUpdateForm">
+            <div class="form-group">
+              <label for="updateName">Name</label>
+              <input id="updateName" type="text" />
+            </div>
+            <div class="form-group">
+              <label for="updatePhone">Phone</label>
+              <input id="updatePhone" type="tel" />
+            </div>
+            <button class="btn btn-primary" type="submit">Save Changes</button>
+            <p id="updateMsg" class="muted" style="margin-top: 0.6rem"></p>
+          </form>
+          <button id="logoutBtn" class="btn btn-outline" style="margin-top: 1rem">Logout</button>
+        </article>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

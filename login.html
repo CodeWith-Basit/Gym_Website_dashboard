@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | PowerFit Gym</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="auth-wrap">
+      <div class="card auth-card">
+        <h2 class="section-title">Welcome Back</h2>
+        <p class="muted">Login with email/username and password.</p>
+        <form id="loginForm" style="margin-top: 1rem">
+          <div class="form-group">
+            <label for="loginIdentifier">Email or Username</label>
+            <input id="loginIdentifier" type="text" required />
+          </div>
+          <div class="form-group">
+            <label for="loginPassword">Password</label>
+            <input id="loginPassword" type="password" required />
+          </div>
+          <p id="loginError" class="error"></p>
+          <button type="submit" class="btn btn-primary">Login</button>
+        </form>
+        <div class="social-row">
+          <button id="googleBtn" class="btn btn-outline" type="button">Google Login</button>
+          <button id="facebookBtn" class="btn btn-outline" type="button">Facebook Login</button>
+        </div>
+        <p id="socialMsg" class="muted" style="margin-top: 0.5rem"></p>
+        <p style="margin-top: 1rem">
+          <a class="muted" href="forgot-password.html">Forgot Password?</a>
+        </p>
+        <p class="muted">No account? <a href="signup.html">Register here</a></p>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>

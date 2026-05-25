@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Class Schedule | PowerFit Gym</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-wrap">
+        <a class="logo" href="index.html">Power<span>Fit</span></a>
+        <button id="mobileToggle" class="mobile-toggle">Menu</button>
+        <nav id="navLinks" class="nav-links">
+          <a href="index.html">Home</a><a href="about.html">About</a><a href="membership.html">Membership</a><a href="trainers.html">Trainers</a><a href="programs.html">Services</a><a href="schedule.html">Schedule</a><a href="contact.html">Contact</a><a href="dashboard.html">Dashboard</a>
+          <button id="themeToggle" class="btn btn-outline">Theme</button>
+        </nav>
+      </div>
+    </header>
+    <main class="container section">
+      <h2 class="section-title">Weekly Class Schedule</h2>
+      <article class="card">
+        <table class="schedule-table">
+          <thead><tr><th>Class</th><th>Trainer</th><th>Time</th></tr></thead>
+          <tbody>
+            <tr><td>Yoga</td><td>Emma Roy</td><td>7:00 AM</td></tr>
+            <tr><td>Cardio Burn</td><td>Alex Khan</td><td>9:00 AM</td></tr>
+            <tr><td>Strength Training</td><td>David Ali</td><td>6:30 PM</td></tr>
+          </tbody>
+        </table>
+      </article>
+
+      <section class="section">
+        <h3 class="section-title">Booking System</h3>
+        <article class="card">
+          <form id="bookingForm" class="grid-2">
+            <div class="form-group"><label for="bookName">Your Name</label><input id="bookName" type="text" required /></div>
+            <div class="form-group">
+              <label for="bookType">Booking Type</label>
+              <select id="bookType" required><option value="">Select</option><option>Class</option><option>Personal Training</option></select>
+            </div>
+            <div class="form-group">
+              <label for="bookTrainer">Trainer</label>
+              <select id="bookTrainer" required><option value="">Select</option><option>Alex Khan</option><option>Emma Roy</option><option>David Ali</option></select>
+            </div>
+            <div class="form-group"><label for="bookDate">Date</label><input id="bookDate" type="date" required /></div>
+            <button class="btn btn-primary" type="submit">Book Now</button>
+          </form>
+          <p id="bookMsg" class="muted" style="margin-top: 0.7rem"></p>
+          <ul id="bookingList" class="list" style="margin-top: 0.8rem"></ul>
+        </article>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
